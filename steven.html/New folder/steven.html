@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tables</title>
+
+<style>
+    table {
+        border-collapse: collapse;
+        width: 80%;
+        margin: 20px auto;
+    }
+    th, td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+    h3 {
+        text-align: center;
+    }
+    .link {
+        text-align: center;
+        margin: 30px;
+    }
+    .link a {
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+        background-color: #0077cc;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+    .link a:hover {
+        background-color: #005fa3;
+    }
+</style>
+</head>
+<body>
+
+<!-- FIRST TABLE -->
+<table>
+<tr>
+    <th>Monday</th>
+    <th>Tuesday</th>
+    <th>Wednesday</th>
+    <th>Thursday</th>
+    <th>Friday</th>
+</tr>
+<tr>
+    <td>SCS101</td>
+    <td>SCS104</td>
+    <td>SCS105</td>
+    <td></td>
+    <td></td>
+</tr>
+<tr>
+    <td></td>
+    <td></td>
+    <td>SCS104</td>
+    <td></td>
+    <td>SCS105</td>
+</tr>
+<tr>
+    <td></td>
+    <td>SCS101</td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+<tr>
+    <td>SCS101</td>
+    <td></td>
+    <td></td>
+    <td>SCS102</td>
+    <td>SCS102</td>
+</tr>
+</table>
+
+<h3>My Second Table</h3>
+
+<!-- SECOND TABLE -->
+<table>
+<tr>
+    <th>Monday</th>
+    <th>Tuesday</th>
+    <th>Wednesday</th>
+    <th>Thursday</th>
+    <th>Friday</th>
+</tr>
+<tr>
+    <td rowspan="2">SCS101</td>
+    <td>SCS104</td>
+    <td>SCS105</td>
+    <td rowspan="2"></td>
+    <td></td>
+</tr>
+<tr>
+    <td></td>
+    <td>SCS104</td>
+    <td>SCS105</td>
+</tr>
+<tr>
+    <td></td>
+    <td colspan="4">SCS101</td>
+</tr>
+<tr>
+    <td>SCS101</td>
+    <td></td>
+    <td></td>
+    <td>SCS102</td>
+    <td>SCS102</td>
+</tr>
+</table>
+
+<h3>My Third Table</h3>
+
+<!-- THIRD TABLE -->
+<table>
+<tr>
+    <th>Monday</th>
+    <th>Tuesday</th>
+    <th>Wednesday</th>
+    <th>Thursday</th>
+    <th>Friday</th>
+</tr>
+<tr>
+    <td rowspan="2">SCS101</td>
+    <td>SCS104</td>
+    <td>SCS105</td>
+    <td rowspan="2">
+        i. Eat<br>
+        ii. Sleep
+    </td>
+    <td></td>
+</tr>
+<tr>
+    <td></td>
+    <td>SCS104</td>
+    <td>SCS105</td>
+</tr>
+<tr>
+    <td></td>
+    <td colspan="4">SCS101</td>
+</tr>
+<tr>
+    <td>SCS101</td>
+    <td></td>
+    <td></td>
+    <td>SCS102</td>
+    <td>SCS102</td>
+</tr>
+</table>
+
+<!-- LINK AT THE END -->
+<div class="link">
+    <a href="page 2.html">Go to Page 2</a>
+</div>
+
+</body>
+</html>
