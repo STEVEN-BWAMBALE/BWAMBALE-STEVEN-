@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <name>Steven Bwambale</name>
+        <course>Computer Science</course>
+        <year>Year 2</year>
+    </student>
+
+    <student>
+        <name>Jane Doe</name>
+        <course>Information Technology</course>
+        <year>Year 1</year>
+    </student>
+</students>
